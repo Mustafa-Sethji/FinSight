@@ -1,0 +1,32 @@
+[
+  {
+    "id": "G1",
+    "title": "Shared devices",
+    "keywords": "linked device shared accounts network connections household reused devices",
+    "text": "Check for a shared household or a public terminal. Several accounts using one device can justify review, but the link alone does not establish fraud."
+  },
+  {
+    "id": "G2",
+    "title": "Cross-border payments",
+    "keywords": "international country geography travel foreign location cross border overseas",
+    "text": "Compare the route with the account's usual activity. Travel and international shopping can both explain a cross-border payment."
+  },
+  {
+    "id": "G3",
+    "title": "Large purchases",
+    "keywords": "amount size high value unusual spending large purchase expensive",
+    "text": "Compare the amount with earlier purchases in the same currency. One large purchase is insufficient evidence for an adverse decision."
+  },
+  {
+    "id": "G4",
+    "title": "First use of a device",
+    "keywords": "new device unfamiliar first seen login phone replacement",
+    "text": "Check whether the account recently changed phones. A device can be new to an account even when other people have used it."
+  },
+  {
+    "id": "G5",
+    "title": "Manual review",
+    "keywords": "manual review policy rules next steps threshold score flag approve block escalation",
+    "text": "A score at or above the review threshold puts a payment in the queue. Document supporting and conflicting evidence for a human reviewer. Never treat a flag as a confirmed outcome."
+  }
+]
