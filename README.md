@@ -217,3 +217,4 @@ Keep the Python server running and use `npm --prefix frontend run dev` in a seco
 | Regression tests | [test_finsight.py](tests/test_finsight.py) |
 
 FinSight is an educational project with fictional policies and no connection to a payment provider. The [codestorywithMIK local agent tutorial](https://github.com/MAZHARMIK/python-ai-agent-ollama) inspired the use of Ollama and tools. FinSight has its own implementation, dataset, interface and experiments.
+# FinSight
